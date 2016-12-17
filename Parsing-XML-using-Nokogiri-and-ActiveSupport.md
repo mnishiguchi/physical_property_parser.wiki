@@ -8,7 +8,7 @@ xml_doc = Nokogiri::XML(raw_xml)
 
 ```
 xml_doc.xpath("PhysicalProperty/Property") # using xpath
-xml_doc.xpath("PhysicalProperty Property") # using css
+xml_doc.css("PhysicalProperty Property")   # using css
 ```
 
 #### 3. Converting a nokogiri node to a string then to a Ruby hash
